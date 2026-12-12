@@ -18,20 +18,20 @@
     "db:push": "drizzle-kit push"
   },
   "dependencies": {
-    "@ai-sdk/gateway": "^2.0.186",
-    "@ai-sdk/vue": "^2.0.295",
+    "@ai-sdk/gateway": "^2.0.188",
+    "@ai-sdk/vue": "^2.0.297",
     "@iconify-json/logos": "^1.2.21",
-    "@iconify-json/lucide": "^1.2.162",
-    "@iconify-json/simple-icons": "^1.2.105",
+    "@iconify-json/lucide": "^1.2.165",
+    "@iconify-json/simple-icons": "^1.2.106",
     "@nuxt/ui": "^4.13.1",
-    "@nuxtjs/mdc": "^0.23.4",
+    "@nuxtjs/mdc": "^0.23.5",
     "@vercel/analytics": "^1.6.1",
-    "ai": "^5.0.295",
+    "ai": "^5.0.297",
     "date-fns": "^4.4.0",
     "drizzle-orm": "^0.45.4",
     "motion-v": "^1.10.3",
     "nuxt": "^4.7.1",
-    "nuxt-auth-utils": "^0.6.2",
+    "nuxt-auth-utils": "^0.6.4",
     "pg": "^8.23.1",
     "shiki-stream": "^0.1.5"
   },
@@ -41,7 +41,7 @@
     "drizzle-kit": "^0.31.11",
     "eslint": "^9.39.5",
     "typescript": "^5.9.3",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.1"
   },
   "resolutions": {
     "unimport": "5.7.0"
